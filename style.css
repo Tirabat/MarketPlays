@@ -1,0 +1,31 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+main{
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+.search{
+    display: flex;
+    align-items: center;
+    
+}
+.filters{
+    display: flex;
+    padding: 10px;
+    border: 1px solid black;
+    height: 10%;
+    width: 10%;
+    flex-direction: column;
+}
+.kategoree{
+    display: flex;
+    flex-direction: column;
+}
+.price{
+    display: flex;
+    flex-direction: column;
+}
