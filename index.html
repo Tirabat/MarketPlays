@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Маркетплейс</title>
     <script src="index.js" defer></script>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,11 +31,15 @@
             </div>
             <div class="price">
                 <input type="text" id="startPrice" placeholder="ОТ">
-                <input type="text" id="startPrice" placeholder="ДО">
+                <input type="text" id="endPrice" placeholder="ДО">
             </div>
         </div>
-        <div class="search">
-            <input type="text" id="search" placeholder="Поиск">
+
+        <div class="content">
+            <div class="search">
+                <input type="text" id="search" placeholder="Поиск">
+            </div>
+            <div class="products" id="products"></div>
         </div>
     </main>
 </body>

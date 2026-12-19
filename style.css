@@ -112,3 +112,54 @@ main {
     border-color: rgb(43, 78, 255);
     box-shadow: 0 0 0 3px rgba(43, 78, 255, 0.15);
 }
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(218, 225, 236);
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 4px 16px rgba(17, 24, 39, 0.06);
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: rgb(245, 247, 250);
+}
+
+.card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.card-price {
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(43, 78, 255);
+}
+
+.empty {
+    grid-column: 1 / -1;
+    font-size: 18px;
+    color: rgb(100, 110, 125);
+}
